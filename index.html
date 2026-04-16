@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Redirecting to MMAUG Community Articles</title>
+  <script>
+    // Preserve the path so deep links work
+    var newBase = "https://mmaug-org.github.io/community-articles/";
+    var path = window.location.pathname.replace(/^\/community-articles\/?/, "");
+    var hash = window.location.hash || "";
+    var search = window.location.search || "";
+    window.location.replace(newBase + path + search + hash);
+  </script>
+  <meta http-equiv="refresh" content="0;url=https://mmaug-org.github.io/community-articles/">
+</head>
+<body>
+  <p>This site has moved to <a href="https://mmaug-org.github.io/community-articles/">mmaug-org.github.io/community-articles</a>.</p>
+</body>
+</html>
